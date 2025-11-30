@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Using Functions</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            margin-top: 40px;
+        }
+        input {
+            margin: 5px;
+            padding: 8px;
+            width: 160px;
+        }
+        button {
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+        #answer {
+            margin-top: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Multiplication Using Functions</h2>
+
+    <input id="number1" type="number" placeholder="Enter first number"><br>
+    <input id="number2" type="number" placeholder="Enter second number"><br>
+
+    <button onclick="showResult()">Multiply</button>
+
+    <div id="answer"></div>
+
+    <script>
+
+        // Function with parameters
+        function multiply(a, b){
+            return a * b;
+        }
+
+        // Function called on button click
+        function showResult(){
+            let x = Number(document.getElementById("number1").value);
+            let y = Number(document.getElementById("number2").value);
+
+            let result = multiply(x, y);
+
+            document.getElementById("answer").innerHTML = "Answer = " + result;
+        }
+
+    </script>
+
+</body>
+</html>
